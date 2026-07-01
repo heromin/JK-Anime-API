@@ -1,4 +1,4 @@
-# **:triangular_flag_on_post: JKANIME** (version 2.0.4)
+# **:triangular_flag_on_post: JKANIME** (version 2.0.5) (ACTUALIZADO PARA QUE FUNCIONE EN LA PAGINA ACTUAL 01/07/26)
 
 ![node version](https://img.shields.io/badge/node->=10.16.x-brightgreen.svg)
 ![npm version](https://img.shields.io/badge/npm->=6.9.x-brightgreen.svg)
